@@ -1,13 +1,13 @@
 // The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain
 // A tiny Node program (stdlib only) that writes one funny line to the
 // make.fun output file. The umbrella speaks for itself, and honestly,
-// it has a point: folding is kind of its whole thing.
+// it has a point: $4 buys shade, not loyalty.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Don't blame me for vanishing in the rain — I was literally engineered to fold under pressure, and you bought me for $4 at a gas station.";
+  "I didn't vanish, I flipped inside-out, saw my own ribs, and quit — $4 at a gas station buys shade, not loyalty in a storm.";
 
 const MAX_CHARS = 280;
 
