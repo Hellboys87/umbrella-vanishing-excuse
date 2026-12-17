@@ -7,11 +7,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "I didn't vanish, I flipped inside-out, saw my own ribs, and quit — $4 at a gas station buys shade, not loyalty in a storm.";
+  "I didn't vanish — I flipped inside-out, saw my own ribs, and resigned: $4 at a gas station buys shade, not loyalty in a storm.";
 
 const MAX_CHARS = 280;
 
 function assertValidLine(line: string): void {
+  if (line.trim().length === 0) {
+    throw new Error("Entry must not be empty.");
+  }
   if (line.includes("\n")) {
     throw new Error("Entry must be exactly one line.");
   }
